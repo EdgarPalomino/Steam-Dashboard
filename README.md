@@ -30,7 +30,7 @@ All of this feeds a Snowflake warehouse queried directly by a Streamlit dashboar
 
 ## Demo Videos
 
-https://github.com/user-attachments/assets/5514ec85-e96c-4293-b833-635fb5d75866
+https://github.com/user-attachments/assets/660fe4a9-8059-4a00-96f1-9be471194336
 
 ## Architecture
 
